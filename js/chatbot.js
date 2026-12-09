@@ -1,4 +1,4 @@
-
+﻿
 /*
  * SmartMart Assistant UI
  * Menus, chat, product browser and window controls
@@ -63,33 +63,33 @@
             <header class="chatbot-header">
 
                 <div class="chatbot-avatar"
-                     aria-hidden="true">✦</div>
+                     aria-hidden="true">âœ¦</div>
 
                 <div class="chatbot-header-info">
                     <h2>SmartMart Assistant</h2>
 
                     <div class="chatbot-status">
                         <span class="chatbot-status-dot"></span>
-                        Local AI + SmartMart Data
+                        Groq AI + SmartMart Data
                     </div>
-                </div>
+                </div>  
 
                 <div class="chatbot-header-actions">
 
                     <button id="chatbotMinimize"
                             type="button"
                             aria-label="Minimize"
-                            title="Minimize">−</button>
+                            title="Minimize">âˆ’</button>
 
                     <button id="chatbotMaximize"
                             type="button"
                             aria-label="Maximize"
-                            title="Maximize">⛶</button>
+                            title="Maximize">â›¶</button>
 
                     <button id="chatbotClose"
                             type="button"
                             aria-label="Close and reset"
-                            title="Close and reset">×</button>
+                            title="Close and reset">Ã—</button>
 
                 </div>
             </header>
@@ -109,10 +109,10 @@
 
                     <div class="chatbot-menu-tools">
                         <button id="chatbotBack"
-                                type="button">← Back</button>
+                                type="button">â† Back</button>
 
                         <button id="chatbotHome"
-                                type="button">⌂ Main Menu</button>
+                                type="button">âŒ‚ Main Menu</button>
                     </div>
 
                     <form id="chatbotForm"
@@ -197,11 +197,11 @@
         main: [
             "Main Menu",
             [
-                ["inventory", "📦 Inventory Management"],
-                ["orders", "🚚 Orders & Delivery"],
-                ["sales", "📊 Sales Analytics"],
-                ["intelligence", "🧠 Stock Intelligence"],
-                ["summary", "📋 Business Summary"]
+                ["inventory", "ðŸ“¦ Inventory Management"],
+                ["orders", "ðŸšš Orders & Delivery"],
+                ["sales", "ðŸ“Š Sales Analytics"],
+                ["intelligence", "ðŸ§  Stock Intelligence"],
+                ["summary", "ðŸ“‹ Business Summary"]
             ]
         ],
 
@@ -375,7 +375,7 @@
 
         if (result.type === "forecast") {
             const target =
-                bubble || add("Loading historical forecasts…");
+                bubble || add("Loading historical forecastsâ€¦");
 
             return Engine.forecasts(result.query)
                 .then(answer => {
@@ -457,7 +457,7 @@
         const button = $("#chatbotMaximize");
 
         button.textContent =
-            expanded ? "❐" : "⛶";
+            expanded ? "â" : "â›¶";
 
         button.title =
             expanded ? "Restore" : "Maximize";
@@ -495,7 +495,7 @@
         messages.replaceChildren();
 
         add(
-            "Hello! 👋 I'm your SmartMart Assistant. " +
+            "Hello! ðŸ‘‹ I'm your SmartMart Assistant. " +
             "Choose a menu or ask a question."
         );
 
@@ -526,7 +526,7 @@
         sort.setAttribute("aria-label", "Sort products");
 
         const sortOptions = [
-            ["name", "Name A–Z"],
+            ["name", "Name Aâ€“Z"],
             ["stockAsc", "Lowest stock"],
             ["stockDesc", "Highest stock"],
             ["priceAsc", "Lowest price"],
@@ -695,11 +695,11 @@
                     title.textContent = product.name;
 
                     detail.textContent =
-                        `${money(product.price)} · ` +
+                        `${money(product.price)} Â· ` +
                         `Stock ${product.stock}` +
                         (
                             Number(product.stock) <= limit()
-                                ? " · LOW STOCK"
+                                ? " Â· LOW STOCK"
                                 : ""
                         );
 
@@ -708,7 +708,7 @@
                 }
 
                 const previous = btn(
-                    "‹ Previous",
+                    "â€¹ Previous",
                     () => {
                         page--;
                         render();
@@ -716,7 +716,7 @@
                 );
 
                 const next = btn(
-                    "Next ›",
+                    "Next â€º",
                     () => {
                         page++;
                         render();
@@ -777,7 +777,7 @@
 
     async function respond(raw, turn = generation) {
         const bubble = add(
-            "Understanding your question…"
+            "Understanding your questionâ€¦"
         );
 
         const controller = new AbortController();
@@ -880,7 +880,7 @@
     // =========================================
 
     add(
-        "Hello! 👋 I'm your SmartMart Assistant. " +
+        "Hello! ðŸ‘‹ I'm your SmartMart Assistant. " +
         "Select a menu option or ask a question."
     );
 
