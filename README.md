@@ -10,7 +10,7 @@ SmartMart helps supermarket staff track stock, manage customer deliveries, and d
 | Inventory | Add and edit products, update prices and quantities, and filter products by category. |
 | Orders & Delivery | Create multi-item deliveries, review order details, and update delivery status. |
 | Stock Intelligence | Compare available stock with predicted demand, identify products at risk of running out, and view suggested reorder quantities. |
-| AI Chatbot | Ask questions about store data, such as “How much milk is in stock?” The assistant supports a local Ollama model. |
+| AI Chatbot | Ask questions about store data, such as “How much milk is in stock?” The assistant supports a Groq AI. |
 | Expiry Management | Track product batches and expiry notifications. |
 
 ## Run locally
